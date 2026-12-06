@@ -1,0 +1,367 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@600;700&family=Noto+Sans+Devanagari:wght@600;700&family=Noto+Sans+JP:wght@700&family=Noto+Sans+Oriya:wght@600;700&family=Noto+Sans+SC:wght@700&family=Noto+Sans:wght@600;700&display=swap");
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  html[data-theme="vice-city"] {
+    /* Vice City — Sophisticated, Lighter Glassy Sunset Palette (No Neon) */
+    --bg-dark: #18182D;
+    --bg-secondary: #1F1F38;
+    --bg-elevated: #252542;
+
+    --vc-pink: #E9639B;
+    --vc-sunset-pink: #F76685;
+    --vc-purple: #813DBB;
+    --vc-blue-purple: #4C5FCA;
+    --vc-warm-highlight: #FEC497;
+    --vc-lavender: #B586C3;
+    --vc-cream: #FFF1DC;
+
+    --text-primary: #FFF1DC;
+    --text-secondary: rgba(255, 241, 220, 0.78);
+    --text-muted: rgba(255, 241, 220, 0.56);
+
+    /* Refined, non-neon theme accents */
+    --primary-accent: #E9639B;
+    --secondary-accent: #FEC497;
+    --tertiary-accent: #B586C3;
+    --highlight-accent: #FEC497;
+    --quantity-color: #E9639B;
+    --quality-color: #FFF1DC;
+    --skill-pixel-color: #E9639B;
+    --skill-pixel-secondary: #FEC497;
+    --skill-title-color: #E9639B;
+    --accent-solid: #E9639B;
+    --accent-border: rgba(255, 255, 255, 0.16);
+
+    /* Soft, atmospheric twilight gradient */
+    --bg-gradient: linear-gradient(
+      180deg,
+      #232342 0%,
+      #1C1C36 42%,
+      #16172B 100%
+    );
+
+    --accent-gradient: linear-gradient(
+      135deg,
+      rgba(254, 196, 151, 0.22) 0%,
+      rgba(233, 99, 155, 0.24) 100%
+    );
+
+    /* Glassy Button with Subtle White Line Glossing Over (Vanilla-style shimmer on glass) */
+    --glass-button-shimmer: linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.06) 0%,
+      rgba(255, 255, 255, 0.06) 44%,
+      rgba(255, 255, 255, 0.24) 50%,
+      rgba(255, 255, 255, 0.06) 56%,
+      rgba(255, 255, 255, 0.06) 100%
+    );
+
+    --glass-button-shimmer-hover: linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.09) 0%,
+      rgba(255, 255, 255, 0.09) 43%,
+      rgba(255, 255, 255, 0.32) 50%,
+      rgba(255, 255, 255, 0.09) 57%,
+      rgba(255, 255, 255, 0.09) 100%
+    );
+
+    /* Authentic Frosted Glassmorphism */
+    --glass-bg: rgba(255, 255, 255, 0.065);
+    --glass-bg-hover: rgba(255, 255, 255, 0.095);
+    --glass-bg-elevated: rgba(31, 31, 56, 0.62);
+    --glass-border: rgba(255, 255, 255, 0.14);
+    --glass-border-hover: rgba(254, 196, 151, 0.28);
+    --glass-shadow: 0 16px 40px -12px rgba(8, 8, 20, 0.45), 0 1px 0 0 rgba(255, 255, 255, 0.12) inset;
+    --glass-blur: blur(20px) saturate(140%);
+
+    --grid-stroke: rgba(255, 241, 220, 0.04);
+
+    /* Editorial Scroll Typography Stops */
+    --scroll-stop-1: #FFF1DC;
+    --scroll-stop-2: #FEC497;
+    --scroll-stop-3: #E9639B;
+    --scroll-stop-4: #B586C3;
+  }
+
+  html[data-theme="los-santos"] {
+    /* Los Santos — Sophisticated, Lighter Glassy Engraved Olive & Sage Palette (No Neon) */
+    --bg-dark: #171C14;
+    --bg-secondary: #1F261B;
+    --bg-elevated: #262F21;
+
+    --gta-green: #4F7F2A;
+    --gta-deep-green: #263D1D;
+    --gta-olive: #354D25;
+    --gta-muted-green: #78964B;
+    --gta-highlight: #A5B879;
+    --gta-antique-gold: #C6A66B;
+
+    --text-primary: #F0F0E8;
+    --text-secondary: rgba(240, 240, 232, 0.78);
+    --text-muted: rgba(185, 187, 174, 0.62);
+
+    /* Refined, non-neon theme accents */
+    --primary-accent: #78964B;
+    --secondary-accent: #C6A66B;
+    --tertiary-accent: #A5B879;
+    --highlight-accent: #C6A66B;
+    --quantity-color: #78964B;
+    --quality-color: #F0F0E8;
+    --skill-pixel-color: #78964B;
+    --skill-pixel-secondary: #C6A66B;
+    --skill-title-color: #A5B879;
+    --accent-solid: #4F7F2A;
+    --accent-border: rgba(200, 220, 190, 0.16);
+
+    /* Soft, atmospheric olive-sage gradient */
+    --bg-gradient: linear-gradient(
+      180deg,
+      #20281B 0%,
+      #1A2116 45%,
+      #141911 100%
+    );
+
+    --accent-gradient: linear-gradient(
+      135deg,
+      rgba(79, 127, 42, 0.22) 0%,
+      rgba(198, 166, 107, 0.20) 100%
+    );
+
+    /* Glassy Button with Subtle White Line Glossing Over */
+    --glass-button-shimmer: linear-gradient(
+      110deg,
+      rgba(230, 240, 220, 0.06) 0%,
+      rgba(230, 240, 220, 0.06) 44%,
+      rgba(255, 255, 255, 0.22) 50%,
+      rgba(230, 240, 220, 0.06) 56%,
+      rgba(230, 240, 220, 0.06) 100%
+    );
+
+    --glass-button-shimmer-hover: linear-gradient(
+      110deg,
+      rgba(230, 240, 220, 0.09) 0%,
+      rgba(230, 240, 220, 0.09) 43%,
+      rgba(255, 255, 255, 0.30) 50%,
+      rgba(230, 240, 220, 0.09) 57%,
+      rgba(230, 240, 220, 0.09) 100%
+    );
+
+    /* Authentic Frosted Glassmorphism */
+    --glass-bg: rgba(230, 240, 220, 0.06);
+    --glass-bg-hover: rgba(230, 240, 220, 0.09);
+    --glass-bg-elevated: rgba(27, 34, 23, 0.64);
+    --glass-border: rgba(200, 220, 190, 0.14);
+    --glass-border-hover: rgba(165, 184, 121, 0.28);
+    --glass-shadow: 0 16px 40px -12px rgba(6, 9, 5, 0.48), 0 1px 0 0 rgba(230, 240, 220, 0.11) inset;
+    --glass-blur: blur(20px) saturate(135%);
+
+    --grid-stroke: rgba(240, 240, 232, 0.038);
+
+    /* Editorial Scroll Typography Stops */
+    --scroll-stop-1: #F0EBDD;
+    --scroll-stop-2: #D7C49B;
+    --scroll-stop-3: #78964B;
+    --scroll-stop-4: #4F7F2A;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    background-image: var(--bg-gradient);
+    background-attachment: fixed;
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+    transition:
+      background-color 750ms cubic-bezier(0.4, 0, 0.2, 1),
+      color 750ms cubic-bezier(0.4, 0, 0.2, 1);
+  }
+}
+
+/* Vanilla Website White-Line Shimmer Animation on Frosted Glass Buttons */
+@keyframes shimmer {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+.animate-glass-shimmer {
+  background-image: var(--glass-button-shimmer);
+  background-size: 200% 100%;
+  animation: shimmer 2.4s linear infinite;
+}
+
+.animate-glass-shimmer:hover {
+  background-image: var(--glass-button-shimmer-hover);
+}
+
+/* Marquee Horizontal Scrolling Animations for Skills Section */
+@keyframes marqueeRightToLeft {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeLeftToRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee-rtl {
+  display: flex;
+  width: max-content;
+  animation: marqueeRightToLeft 28s linear infinite;
+}
+
+.animate-marquee-ltr {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeftToRight 28s linear infinite;
+}
+
+.animate-marquee-rtl:hover,
+.animate-marquee-ltr:hover {
+  animation-play-state: paused;
+}
+
+/* Synchronized theme transitions across surfaces, borders, and typography */
+.theme-surface-transition,
+.glass-surface,
+.glass-nav,
+.glass-card,
+.glass-btn {
+  transition:
+    background-color 750ms cubic-bezier(0.4, 0, 0.2, 1),
+    background 750ms cubic-bezier(0.4, 0, 0.2, 1),
+    border-color 750ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 750ms cubic-bezier(0.4, 0, 0.2, 1),
+    box-shadow 750ms cubic-bezier(0.4, 0, 0.2, 1),
+    transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Shared Frosted Glassmorphism System */
+.glass-surface {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: 20px;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: 18px;
+}
+
+.glass-card:hover {
+  background: var(--glass-bg-hover);
+  border-color: var(--glass-border-hover);
+}
+
+/* Architectural Rectangular Navigation Container */
+.glass-nav {
+  background: var(--glass-bg-elevated);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border-radius: 12px;
+}
+
+/* Premium Glass Button with White-Line Shimmer */
+.glass-btn {
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-shadow);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+}
+
+.glass-btn:hover {
+  border-color: var(--glass-border-hover);
+}
+
+/* Graceful fallback for browsers without backdrop-filter support */
+@supports not ((backdrop-filter: blur(10px)) or (-webkit-backdrop-filter: blur(10px))) {
+  .glass-surface,
+  .glass-card,
+  .glass-nav,
+  .glass-btn {
+    background: var(--bg-secondary);
+  }
+}
+
+/* Subtle Architectural Grid Overlay */
+.bg-cinematic-grid {
+  background-size: 44px 44px;
+  background-image:
+    linear-gradient(to right, var(--grid-stroke) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-stroke) 1px, transparent 1px);
+}
+
+/* Native Script & Classic GTA Display Font Classes */
+.font-gta-classic,
+.font-display-en {
+  font-family: var(--font-bebas), var(--font-oswald), sans-serif;
+}
+
+.font-display-latin {
+  font-family: var(--font-oswald), var(--font-bebas), sans-serif;
+}
+
+.font-bengali {
+  font-family: "Noto Sans Bengali", sans-serif;
+}
+
+.font-hindi {
+  font-family: "Noto Sans Devanagari", sans-serif;
+}
+
+.font-odia {
+  font-family: "Noto Sans Oriya", "Noto Sans Odia", sans-serif;
+}
+
+.font-russian {
+  font-family: "Noto Sans", var(--font-oswald), sans-serif;
+}
+
+.font-chinese {
+  font-family: "Noto Sans SC", sans-serif;
+}
+
+.font-japanese {
+  font-family: "Noto Sans JP", sans-serif;
+}
+
+/* Reduced Motion Compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
